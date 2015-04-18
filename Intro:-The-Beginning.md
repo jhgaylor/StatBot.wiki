@@ -6,10 +6,12 @@ I'm not starting this project from scratch nor did I just have the idea. I've ha
 
 I am planning to launch a product, not just build a cool piece of tech. As the technical founder, I didn't spend much time on non-technicals like a marketing plan (neither did my non-tech founder, that's why we're here!) and that has haunted me recently. For this project I'll be building a landing page using LaunchRock and trying to generate some buzz while collecting email addresses and gamer handles. I will give users access to a closed alpha for inviting others in an attempt to leverage virality and I plan to reach out to twitch streamers as well as those with large communities to spread the word about StatBot. These social advocates can help me reach a targeted audience very quickly as well as add momentum behind the launch. 
 
-Describe the problem users face and some of the features that this system has to put out those fires.
+League of Legends players, especially those not in the top tier of competitive play, often need more information about the game... quickly! It is quite common for players to "alt-tab" to sites like [lolking](http://www.lolking.net/), [lolnexus](http://www.lolnexus.com/), [lolcounter](http://www.lolcounter.com/), [probuilds](http://www.probuilds.net/), or many others. Once on the site gamers have to type, click, and wait on load times, all while under extreme time pressure. To make matters worse, they often need information from one (or multiple!) source(s) during champion select, another source at the load screen, and yet another during the game. All of these things add to the players' stress level, and some times, they don't get done in time and these constraints have in game ramifications.
 
-Describe general architecture of the system and justify each subsystem.
+StatBot aims to solve this pain point. Through `LoLHubot` it will provide a chat based interface for retrieving the data gamers need. It is capable of visiting all the necessary data sources simultaneously, aggregating the needed information, and presenting an easily digestible readout to the user to enable him or her to make quick decisions in which they can be confident. Through `WebApp` and `MobileApp` StatBot will enable gamers to configure custom commands as well as visualize the results of the commands. While, eventually StatBot will do plenty of things that aren't directly addressing the pain point LoL gamers are facing, solving that problem is absolutely the primary objective.
 
-Justify DB decisions.
+[Describe general architecture of the system and justify each subsystem.]
 
-Describe what materials existed before today and their origin.
+[Justify DB decisions.]
+
+[Describe what materials existed before today and their origin.]
