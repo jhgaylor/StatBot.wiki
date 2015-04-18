@@ -11,9 +11,10 @@ Some of the things I've installed are:
 * chrome - web browser of choice. I'm most familiar using it for standard browsing as well as for my client application's runtime environment.
 * Sketch3 - a great tool for mocking up client UIs
 * dash - documentation lookups
-* dockerd - I'll be using docker to manage the deploys of StatBot's services and need dockerd to build images and run containers locally.
+* boot2docker - I'll be using docker to manage the deploys of StatBot's services and need dockerd to build images and run containers locally.
 * iterm2 - terminal emulator
 * dropbox - Who wants to lose their work when a drive crashes? Not me!
+* skype - Gotta stay in touch, ya know?
 
 I did not install either mongodb or redis because I will be running those services in docker containers to save on time as well as keep an identical environment in development and production.
 
