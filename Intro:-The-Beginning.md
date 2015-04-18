@@ -12,4 +12,9 @@ StatBot aims to solve this pain point. Through `LoLHubot` it will provide a chat
 
 StatBot is divided into micro services and depends on both a persistent datastore (MongoDB) and an in memory cache (Redis). Each service is run inside of a docker container and deployed from docker images which are rebuilt any time the master branch of the [StatBot repository](https://github.com/jhgaylor/StatBot) is updated. This approach was easy to setup and it is simple for new people coming in to the project to grok, but it makes it impossible to have multiple versions of a single service deployed in the wild. For this project, I don't need to run multiple versions of a given service since the whole system is deployed as a whole unit. However, this project could quickly outgrow this decision if `MobileApp` and `WebApp` were being developed at different paces and compatibility breaking changes needed to be made to the api server to satisfy the development speed of one while the other couldn't be updated in time.
 
-[Justify DB decisions.]
+For this application the database choices didn't seem that important. I'm sure there is a ton of relational data that I'm about to store in a non-relational database, but often the data is structureless and the rigor of SQL schemas would have slowed development down. After weighing the pros and cons, MongoDB was chosen to facilitate Meteor being used for the web and mobile applcations. Redis was chosen because I'm more familiar with it and its tools.
+
+I hope I've left you with a clear image of where this project started, where it is going, why it exists, and a high level image of how it is structured technically.
+
+- Jake
+
