@@ -16,5 +16,5 @@ For this application the database choices didn't seem that important. I'm sure t
 
 I hope I've left you with a clear image of where this project started, where it is going, why it exists, and a high level image of how it is structured technically.
 
-- Jake
+**Jake**
 
