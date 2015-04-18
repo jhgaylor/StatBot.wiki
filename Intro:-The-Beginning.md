@@ -10,8 +10,6 @@ League of Legends players, especially those not in the top tier of competitive p
 
 StatBot aims to solve this pain point. Through `LoLHubot` it will provide a chat based interface for retrieving the data gamers need. It is capable of visiting all the necessary data sources simultaneously, aggregating the needed information, and presenting an easily digestible readout to the user to enable him or her to make quick decisions in which they can be confident. Through `WebApp` and `MobileApp` StatBot will enable gamers to configure custom commands as well as visualize the results of the commands. While, eventually StatBot will do plenty of things that aren't directly addressing the pain point LoL gamers are facing, solving that problem is absolutely the primary objective.
 
-[Describe general architecture of the system and justify each subsystem.]
+StatBot is divided into micro services and depends on both a persistent datastore (MongoDB) and an in memory cache (Redis). Each service is run inside of a docker container and deployed from docker images which are rebuilt any time the master branch of the [StatBot repository](https://github.com/jhgaylor/StatBot) is updated. This approach was easy to setup and it is simple for new people coming in to the project to grok, but it makes it impossible to have multiple versions of a single service deployed in the wild. For this project, I don't need to run multiple versions of a given service since the whole system is deployed as a whole unit. However, this project could quickly outgrow this decision if `MobileApp` and `WebApp` were being developed at different paces and compatibility breaking changes needed to be made to the api server to satisfy the development speed of one while the other couldn't be updated in time.
 
 [Justify DB decisions.]
-
-[Describe what materials existed before today and their origin.]
