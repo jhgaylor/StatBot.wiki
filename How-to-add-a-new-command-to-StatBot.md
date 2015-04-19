@@ -1,0 +1,1 @@
+[data sources, command, add a listener to LoLHubot]
