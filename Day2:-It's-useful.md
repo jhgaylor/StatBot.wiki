@@ -1,6 +1,6 @@
-Today, the bot responded to the command "Free" with the free to play champions for this cycle.
+Today, the bot learned a few new commands and has a new pipeline for requesting remote data, cacheing, processing, and returning results.
 
-I needed to be able to develop locally without a 5 minute deadzone in my io loop while dockerhub built my image and tatum redeployed them. I've added some local.sh files to my development machine that sets all the necessary environment variables and start the necessary process. I've gitignored them because they contain sensitive information, but know they are there, silently improving my workflow.
+I needed to be able to develop locally without a 5 minute deadzone in my io loop while dockerhub built my image and tatum redeployed them. I've added some local.sh files to my development machine that sets all the necessary environment variables and start the necessary process. I've gitignored them because they contain sensitive information, but they are there, silently improving my workflow.
 
 Inside of `StatBotAPI` I found some code that I wrote back in the day that abstracted a lot of the nitty gritty of making new commands.  It was in desperate need of rewriting and in some places incomplete, but it provided a solid base to move forward.
 
