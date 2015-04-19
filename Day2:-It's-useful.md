@@ -1,0 +1,1 @@
+[8:15pm] - The bot responded to the command "Free" with the free to play champions for this cycle.
