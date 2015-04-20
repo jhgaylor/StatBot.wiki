@@ -10,6 +10,8 @@
 
 [decision to push off launch day] - [afraid it's going to be viral enough that not being polished/giving good errs/not scaling will be an issue] [not waiting forever, just enough to know when things are going wrong and to avoid 80% of the issues for 20% of the work]
 
+[added first command that uses web scraping - counters]
+
 Below is a snapshot of the help readout for posterity
 
 ```
