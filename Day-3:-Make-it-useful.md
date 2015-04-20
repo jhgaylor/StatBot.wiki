@@ -7,3 +7,9 @@
 [minimist - option parser] - [evolved beyond regex]
 
 [casing issue - comparing names]
+
+Below is a snapshot of the help readout for posterity
+
+```
+
+```
