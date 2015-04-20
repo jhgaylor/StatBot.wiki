@@ -2,4 +2,4 @@
 
 [discussion w/ stephen about more interesting commands]
 
-[have to fork irelia to add static end points]
+[replacing irelia with https://github.com/claudiowilson/LeagueJS]
