@@ -12,6 +12,8 @@
 
 [added first command that uses web scraping - counters]
 
+[outgrew the 512mb DO node. let's try the 1gb instance]
+
 Below is a snapshot of the help readout for posterity
 
 ```
