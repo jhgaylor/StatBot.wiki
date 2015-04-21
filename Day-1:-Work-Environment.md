@@ -1,6 +1,6 @@
 My desk is where I spend most of my waking hours, and as such it tends to accumulate lots of "stuff". My desk was also my SocialDrizzle work space for over 9 months. In the spirit of spring cleaning, my work space is now clutter free and absent are all the sticky notes and notepads full of reminders of work to be done on a dead product.
 
-My computer situation also needed some attention. As I was spending every waking hour getting stuff done, my file systems are in disarray, npm permissions fubar'd, and sublime text lags when scrolling. (Lame!) So today I reinstalled Yosemite on my 13in Mac Book Air and set it up to hack on StatBot.
+My computer situation also needed some attention. As I was spending every waking hour getting stuff done, my file systems were in disarray, npm permissions fubar'd, and sublime text lagged when scrolling. (Lame!) So today I reinstalled Yosemite on my 13in Mac Book Air and set it up to hack on StatBot.
 
 Some of the things I've installed are:
 
