@@ -1,4 +1,5 @@
- Help:
+```
+Help:
 best <handle> - return the champions with the highest win/loss ratio for a player. 
 Options:
   --season: one of [2015, 2014, 3]
@@ -45,3 +46,4 @@ Options:
 
 All available commands: 
 best, counter, free, help, intel, links, ping, refer, rules, stats, worst
+```
