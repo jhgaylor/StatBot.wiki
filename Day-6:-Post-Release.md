@@ -1,3 +1,5 @@
+This post was sent to those that signed up for more information via email as well as posted on the original reddit thread as a comment.
+
 * Commands Processed: 5857
 * Peak command throughput: 625/hr
 * Most Used Commands: help, counter, intel, best
@@ -14,3 +16,5 @@
 * UK: 845
 * Netherlands: 571
 * France: 438
+
+[future of this project pending Riot's blessing]
