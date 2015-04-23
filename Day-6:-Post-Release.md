@@ -9,6 +9,7 @@ This post was sent to those that signed up for more information via email as wel
 
 * Unique viewers: 14073
 * Visits: 14364
+* users: 840
 
 * Top Countries by visiters:
 * US: 8728
