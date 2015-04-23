@@ -2,7 +2,7 @@ Commands Processed: 5857
 Peak command throughput: 625/hr
 Most Used Commands: help, counter, intel, best
 Most friends gained in an hour: 148
-# of in game referrals: 132 (NA only)
+number of in game referrals: 132 (NA only)
 Emails collected: 727
 
 Unique viewers: 14073
