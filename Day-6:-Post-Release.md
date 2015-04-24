@@ -1,5 +1,7 @@
 This post was sent to those that signed up for more information via email as well as posted on the [original reddit thread](http://www.reddit.com/r/leagueoflegends/comments/33gu1a/statbot_get_critical_information_directly_via_chat/) as a comment.
 
+----------
+
 First I wanted to let you know that launch was quite successful. Tens of thousands of people visited StatBot, Hundreds of League players friended Statbot within a few hours, swamping StatBot's servers and hitting the friend cap.
 
 Unfortunately, as best I can tell Riot will not allow this tool to exist in production. They don't seem to want anyone connected to both their API and chat server at the same time. [LoLAlerter](http://lolalerter.com/), an app I hadn't heard of before, and one that offers some of the features I wanted to add to StatBot, was recently shutdown for similar reasons.
