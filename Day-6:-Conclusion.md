@@ -4,6 +4,6 @@ StatBot was a wild ride. I set out to build a chat bot for League of Legends and
 [biggest success - DataSources/Commands]
 
 [what i'd do differently - not skimping on mixpanel. roll my own landing page. fuzzy name matching.]
-[biggest mistake]
+[biggest mistake - letting the riot thing slip through the cracks due to lapse in time since research was done and starting on the project.]
 
 [future of this project regardless - abstract DataSource/Command into a package] [generate express bindings from command definitions - this would be useful for anyone using the DS/C package to proxy other io]
